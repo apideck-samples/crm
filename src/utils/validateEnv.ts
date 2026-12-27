@@ -3,9 +3,6 @@ const message = (variable: string) => {
 }
 
 export const validateEnv = () => {
-  if (!process.env.NEXT_PUBLIC_API_KEY) {
-    throw message('API key')
-  }
   if (!process.env.NEXT_PUBLIC_APP_ID) {
     throw message('Application ID')
   }

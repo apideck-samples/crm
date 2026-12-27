@@ -23,10 +23,10 @@ This project uses the CRM API with the Node SDK. Visit https://developers.apidec
 #### Step 1: Update your environment variables
 
 - Copy `.env.example` and create a `.env.local` file
-- Add your API key: `NEXT_PUBLIC_API_KEY=<your-api-key>`
+- Add your API key: `API_KEY=<your-api-key>` (server only, so without the `NEXT_PUBLIC_` prefix)
 - Add your Application ID: `NEXT_PUBLIC_APP_ID=<your-app-id>`
 - Your env should also include `NEXT_PUBLIC_API_URL=https://unify.apideck.com`
-- Your env could include `NEXT_PUBLIC_CONSUMER_ID=test-consumer`, but if you don't want to scope this application to a single consumer, you should use a unique user identifier as consumer ID. You can provide a consumer ID when [creating a session](https://developers.apideck.com/apis/vault/reference#operation/sessionsCreate) by passing the `x-apideck-consumer-id` header.
+- Every visitor gets a random consumer ID, which the server creates in `src/pages/api/vault/sessions.ts`. In your own app, use the ID of the signed-in user or account when you [create a session](https://developers.apideck.com/apis/vault/reference#operation/sessionsCreate). Never accept the consumer ID from the browser.
 
 #### Step 2: Install dependencies
 

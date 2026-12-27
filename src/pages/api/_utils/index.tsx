@@ -1,2 +1,1 @@
-export { headers } from './headers'
-export { init } from './apideck'
+export { getConsumerId, init } from './apideck'

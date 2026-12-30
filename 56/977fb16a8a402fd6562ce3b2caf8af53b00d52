@@ -1,0 +1,23 @@
+.env.example
+  s_f2ad8582abd2a2::t_1dae8f00a04d18 4
+README.md
+  s_f2ad8582abd2a2::t_c9fc09f7592e53 26
+src/pages/api/vault/sessions.ts
+  s_f2ad8582abd2a2::t_b883c7e96cff3e 44,47,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "56977fb16a8a402fd6562ce3b2caf8af53b00d52",
+  "prompts": {},
+  "sessions": {
+    "s_f2ad8582abd2a2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5a259b7e-31ce-4eaf-8c85-519c199b3db8",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "GJ <1112129+Gdewilde@users.noreply.github.com>"
+    }
+  }
+}
